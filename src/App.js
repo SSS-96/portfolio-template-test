@@ -1,23 +1,40 @@
-import logo from './logo.svg';
-import './App.css';
+import data from "./data.json";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
+    <div style={{ padding: "20px", fontFamily: "sans-serif" }}>
+      <h1>{data.name}</h1>
+      <h2>{data.title}</h2>
+      <p>{data.about}</p>
+
+      <h3>Experience</h3>
+      <ul>
+        {data.experience.map((exp, i) => (
+          <li key={i}>
+            {exp.role} at {exp.company} ({exp.duration})
+          </li>
+        ))}
+      </ul>
+
+      <h3>Projects</h3>
+      <ul>
+        {data.projects.map((proj, i) => (
+          <li key={i}>
+            <a href={proj.link} target="_blank" rel="noreferrer">
+              {proj.name}
+            </a>{" "}
+            - {proj.description}
+          </li>
+        ))}
+      </ul>
+
+      <h3>Contact</h3>
+      <p>Email: {data.contact.email}</p>
+      <p>
+        <a href={data.contact.linkedin} target="_blank" rel="noreferrer">
+          LinkedIn
         </a>
-      </header>
+      </p>
     </div>
   );
 }

@@ -1,0 +1,33 @@
+{
+  "name": "Your Name",
+  "title": "Your Title",
+  "about": "A short bio goes here.",
+  "experience": [
+    {
+      "role": "Frontend Developer",
+      "company": "Awesome Co.",
+      "duration": "2021 - Present"
+    },
+    {
+      "role": "Intern",
+      "company": "Startup Inc.",
+      "duration": "2020 - 2021"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Portfolio Creator",
+      "link": "https://github.com/your-repo",
+      "description": "CLI tool to generate portfolio websites."
+    },
+    {
+      "name": "Weather App",
+      "link": "https://github.com/your-repo/weather-app",
+      "description": "A simple weather forecast app built with React."
+    }
+  ],
+  "contact": {
+    "email": "you@example.com",
+    "linkedin": "https://linkedin.com/in/yourprofile"
+  }
+}
